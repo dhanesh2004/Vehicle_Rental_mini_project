@@ -1,0 +1,14 @@
+{
+    "name": "driveease/vehicle-rental",
+    "description": "Vehicle Rental Management System - Academic Project",
+    "type": "project",
+    "require": {
+        "php": ">=8.0",
+        "phpmailer/phpmailer": "^6.9"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "includes/"
+        }
+    }
+}

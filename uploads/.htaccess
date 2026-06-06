@@ -1,0 +1,4 @@
+# Prevent PHP execution in uploads directory (Apache 2.4+)
+<FilesMatch "\.php$">
+    Require all denied
+</FilesMatch>

@@ -1,0 +1,27 @@
+# Dependencies
+/vendor/
+
+# Uploads (keep structure, ignore uploaded files)
+/uploads/vehicles/*
+!/uploads/vehicles/.gitkeep
+/uploads/profiles/*
+!/uploads/profiles/.gitkeep
+
+# Logs
+/logs/
+*.log
+
+# Environment
+.env
+config/local.php
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Install (remove after setup)
+/install/
